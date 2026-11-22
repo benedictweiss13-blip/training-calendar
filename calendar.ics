@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-08-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🚴 Rad lang · 100 min
 DESCRIPTION:100 min Grundlage 160–200 W (56–70 % von FTP 282)\, Tritt
  frequenz 90–100.\nAnstiege sitzend\, Watt nicht über 230.\nVerpflegung
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-10-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏊 Schwimmen · 4×200 m (Entlastung)
 DESCRIPTION:Einschwimmen 200 m locker. Technik 10 min: 4×50 m Abschlag (
  Catch-up)\, 4×50 m Seitlage 6-1-6 (Rotation)\, 2×50 m Faust geschlossen
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-10-2@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏋️ Kraft A · Beine (Entlastung)
 DESCRIPTION:Entlastung: gleiche Gewichte\, nur 2 Sätze pro Übung.\nAufw
  ärmen 5 min Rad/Rudergerät + 2 Sätze leicht.\n1) Beinpresse 2×6 (Beck
@@ -69,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-11-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🚴 Rad Trainer · 45 min locker (Entlastung)
 DESCRIPTION:Entlastung.\n45 min bei 150–180 W\, Trittfrequenz 95–100.
  \nDarin 4×30 s hohe Trittfrequenz (110+).
@@ -79,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-12-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏃 Lauf locker · 35 min (Entlastung)
 DESCRIPTION:35 min locker.\nPuls 145–157 (Grundlage)\, etwa 5:35–5:15
   min/km. Am Puls ausrichten\, nicht an der Pace.
@@ -89,7 +89,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-12-2@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🧘 Rumpf & Mobilität · 20 min (Entlastung)
 DESCRIPTION:Statt Kraft B.\nMcGill Big 3: Curl-up\, Seitstütz\, Vierfü
  ßler – je 3 Runden\, 8–10 s halten.\nHüftbeuger-Dehnung 2×45 s pro
@@ -102,7 +102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-14-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏃 Langer Lauf · 60 min (Entlastung)
 DESCRIPTION:60 min ruhig\, Puls unter 157.\nPuls 145–157 (Grundlage)\, 
  etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an der Pace.
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-14-2@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏊 Schwimmen · 2×400 m (Entlastung)
 DESCRIPTION:Einschwimmen 200 m locker.\nEntlastung. 2×400 m locker\, 1 m
  in Pause.\nGesamt ca. 1\,2 km.\nAusschwimmen 100–200 m locker.
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-15-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🚴 Rad lang · 60 min (Entlastung)
 DESCRIPTION:60 min Grundlage 160–200 W (56–70 % von FTP 282)\, Trittf
  requenz 90–100.\nEntlastung: ganz locker\, 150–180 W.
@@ -132,7 +132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏃 Lauf oder Rad · 40 min locker (nach Krankheit)
 DESCRIPTION:Nur wenn du seit 24 h fieberfrei bist und es dir klar besser 
  geht\, sonst Ruhe. Am Freitag gemeinsam anhand der Garmin-Daten entscheid
@@ -144,7 +144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-22-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🚴 Rad Trainer · 60 min locker (nach Krankheit)
 DESCRIPTION:Nur wenn du seit 24 h fieberfrei bist und es dir klar besser 
  geht\, sonst Ruhe. Am Freitag gemeinsam anhand der Garmin-Daten entscheid
@@ -155,30 +155,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-23-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏋️ Kraft A leicht · Beine & Drücken
-DESCRIPTION:**Leicht nach Krankheit:** alle Übungen nur **2 Sätze**\, c
- a. 70 % der Gewichte\, nicht pressen. Bei pochendem Kopfweh abbrechen.\nA
- ufwärmen 5 min Rad/Rudergerät + 2 Sätze leicht.\n1) Physio-Übung: 15-
- kg-Langhantel mit gestreckten Armen über Kopf halten\, dabei Ausfallschr
- itte auf der Stelle\, 3×6–8 pro Bein. Rippen unten\, Bauch fest\, kein
-  Hohlkreuz\, langsam.\n2) Beinpresse 3–4×6 (Becken bleibt am Polster)\
- n3) Bulgarische Split-Squats mit Kurzhanteln 3×6–8 pro Bein\n4) Schrä
- gbankdrücken Maschine 3×8\n5) Latzug (Neutral- oder Untergriff) 3×8\, 
- nicht weit zurücklehnen\n6) Rudern am Kabelturm sitzend 3×10\, aufrecht
- \, Oberkörper ruhig\, kein Schwung\n7) Beinbeuger Maschine 2×10\n8) Wad
- enheben\, 3 s absenken\, 2×12\nPause 2 min zwischen schweren Sätzen. 1
- –2 Wiederholungen Reserve\, kein Muskelversagen. Zu lang? Erst Wadenheb
- en\, dann Beinbeuger weglassen.\nRücken: keine Last auf der Wirbelsäule
-  (Ausnahme Physio-Übung)\, keine Beugung/Drehung unter Last. Hanteln aus
-  den Beinen aufnehmen. Bei Ausstrahlung ins rechte Bein Übung weglassen.
+DESCRIPTION:Leicht nach Krankheit: alle Übungen nur 2 Sätze\, ca. 70 % 
+ der Gewichte\, nicht pressen. Bei pochendem Kopfweh abbrechen.\nAufwärme
+ n 5 min Rad/Rudergerät + 2 Sätze leicht.\n1) Physio-Übung: 15-kg-Langh
+ antel mit gestreckten Armen über Kopf halten\, dabei Ausfallschritte auf
+  der Stelle\, 3×6–8 pro Bein. Rippen unten\, Bauch fest\, kein Hohlkre
+ uz\, langsam.\n2) Beinpresse 3–4×6 (Becken bleibt am Polster)\n3) Bulg
+ arische Split-Squats mit Kurzhanteln 3×6–8 pro Bein\n4) Schrägbankdr
+ ücken Maschine 3×8\n5) Latzug (Neutral- oder Untergriff) 3×8\, nicht w
+ eit zurücklehnen\n6) Rudern am Kabelturm sitzend 3×10\, aufrecht\, Ober
+ körper ruhig\, kein Schwung\n7) Beinbeuger Maschine 2×10\n8) Wadenheben
+ \, 3 s absenken\, 2×12\nPause 2 min zwischen schweren Sätzen. 1–2 Wie
+ derholungen Reserve\, kein Muskelversagen. Zu lang? Erst Wadenheben\, dan
+ n Beinbeuger weglassen.\nRücken: keine Last auf der Wirbelsäule (Ausnah
+ me Physio-Übung)\, keine Beugung/Drehung unter Last. Hanteln aus den Bei
+ nen aufnehmen. Bei Ausstrahlung ins rechte Bein Übung weglassen.
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🚴 Rad Trainer · 45 min locker
 DESCRIPTION:Nach Krankheit\, ganz locker.\n45 min bei 150–180 W\, Tritt
  frequenz 90–100. Keine Intervalle.
@@ -188,7 +188,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏃 Lauf locker · 35 min
 DESCRIPTION:Nach Krankheit\, ganz locker.\n35 min\, Puls unter 150.
 DTSTART;VALUE=DATE:20261125
@@ -197,30 +197,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏋️ Kraft B leicht · Ziehen\, einbeinig\, Rumpf
-DESCRIPTION:**Leicht nach Krankheit:** alle Übungen nur **2 Sätze**\, c
- a. 70 % der Gewichte\, nicht pressen. Bei pochendem Kopfweh abbrechen.\nA
- ufwärmen 5 min Rad/Rudergerät + 2 Sätze leicht.\n1) Physio-Übung: 15-
- kg-Langhantel mit gestreckten Armen über Kopf halten\, dabei Ausfallschr
- itte auf der Stelle\, 3×6–8 pro Bein. Rippen unten\, Bauch fest\, kein
-  Hohlkreuz\, langsam.\n2) Klimmzüge 3×5–8 (bei Bedarf mit Band oder M
- aschine)\, sauber\, ohne Schwung\n3) Schrägbankdrücken Maschine 3×8\n4
- ) Brustgestütztes Rudern\, breiter Griff 3×8–10\, Brust bleibt am Pol
- ster\n5) Step-ups auf Kiste 3×8 pro Bein\n6) Face Pulls + Seitheben sitz
- end im Wechsel\, je 2×12–15\n7) McGill Big 3: Curl-up\, Seitstütz\, V
- ierfüßler mit gestrecktem Arm/Bein – je 3 Runden\, 8–10 s halten\; 
- Pallof-Press 3×10 pro Seite\n1–2 Wiederholungen Reserve\, kein Muskelv
- ersagen.\nRücken: keine Last auf der Wirbelsäule (Ausnahme Physio-Übun
- g)\, keine Beugung/Drehung unter Last. Hanteln aus den Beinen aufnehmen. 
- Bei Ausstrahlung ins rechte Bein Übung weglassen.
+DESCRIPTION:Leicht nach Krankheit: alle Übungen nur 2 Sätze\, ca. 70 % 
+ der Gewichte\, nicht pressen. Bei pochendem Kopfweh abbrechen.\nAufwärme
+ n 5 min Rad/Rudergerät + 2 Sätze leicht.\n1) Physio-Übung: 15-kg-Langh
+ antel mit gestreckten Armen über Kopf halten\, dabei Ausfallschritte auf
+  der Stelle\, 3×6–8 pro Bein. Rippen unten\, Bauch fest\, kein Hohlkre
+ uz\, langsam.\n2) Klimmzüge 3×5–8 (bei Bedarf mit Band oder Maschine)
+ \, sauber\, ohne Schwung\n3) Schrägbankdrücken Maschine 3×8\n4) Brustg
+ estütztes Rudern\, breiter Griff 3×8–10\, Brust bleibt am Polster\n5)
+  Step-ups auf Kiste 3×8 pro Bein\n6) Face Pulls + Seitheben sitzend im W
+ echsel\, je 2×12–15\n7) McGill Big 3: Curl-up\, Seitstütz\, Vierfüß
+ ler mit gestrecktem Arm/Bein – je 3 Runden\, 8–10 s halten\; Pallof-P
+ ress 3×10 pro Seite\n1–2 Wiederholungen Reserve\, kein Muskelversagen.
+ \nRücken: keine Last auf der Wirbelsäule (Ausnahme Physio-Übung)\, kei
+ ne Beugung/Drehung unter Last. Hanteln aus den Beinen aufnehmen. Bei Auss
+ trahlung ins rechte Bein Übung weglassen.
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏃 Lauf locker · 50 min
 DESCRIPTION:50 min locker\, Puls unter 157.\nPuls 145–157 (Grundlage)\,
   etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an der Pace.\nWenn d
@@ -231,7 +231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🚴 Rad · 75 min Grundlage
 DESCRIPTION:75 min Grundlage 160–200 W\, Trittfrequenz 90–100. Keine 
  Intervalle.\nWenn du seit Donnerstag beschwerdefrei bist und die Werte gu
@@ -243,7 +243,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏃 Lauf locker · 30 min
 DESCRIPTION:30 min locker.\nPuls 145–157 (Grundlage)\, etwa 5:35–5:15
   min/km. Am Puls ausrichten\, nicht an der Pace.
@@ -253,7 +253,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🚴 Rad Trainer · Schwelle 3×6 min
 DESCRIPTION:10 min einfahren 160–200 W\, darin 2×1 min 250 W.\nHauptte
  il: 3×6 min bei 255–270 W (90–96 % FTP)\, Trittfrequenz 88–95\, 3 
@@ -265,7 +265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏃 Lauf · 6×1 min zügig
 DESCRIPTION:10 min locker einlaufen.\n6×1 min zügig (Gefühl wie 10-km-
  Wettkampftempo)\, je 1 min locker traben.\nRest bis 30 min locker auslauf
@@ -276,7 +276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏊 Schwimmen · 8×100 m zügig
 DESCRIPTION:Einschwimmen 200 m locker.\nHauptteil: 8×100 m zügig (1:50
  –1:55/100 m)\, 20 s Pause. Die letzten 2 ohne Pull-Buoy.\nAusschwimmen 
@@ -287,7 +287,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🚴 Rad Trainer · 45 min locker
 DESCRIPTION:Nach der letzten Klausur zum Abschalten.\n45 min Grundlage 16
  0–200 W\, Trittfrequenz 90–100. Keine Intervalle.
@@ -297,7 +297,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏃 Lauf locker · 30 min (optional)
 DESCRIPTION:Nur wenn der Umzug Luft lässt.\n30 min locker.\nPuls 145–1
  57 (Grundlage)\, etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an d
@@ -308,7 +308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏃 Lauf locker · 30 min (optional)
 DESCRIPTION:Nur wenn der Umzug Luft lässt.\n30 min locker.\nPuls 145–1
  57 (Grundlage)\, etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an d
@@ -319,7 +319,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🚴 Rad Trainer · 45 min Grundlage
 DESCRIPTION:45 min Grundlage 160–200 W\, Trittfrequenz 90–100.
 DTSTART;VALUE=DATE:20261211
@@ -328,7 +328,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏃 Lauf · 60 min Grundlage
 DESCRIPTION:60 min ruhig\, Puls unter 157.\nPuls 145–157 (Grundlage)\, 
  etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an der Pace.
@@ -338,7 +338,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-2@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🏊 Schwimmen · 4×300 m
 DESCRIPTION:Einschwimmen 200 m locker. Technik 10 min: 4×50 m Abschlag (
  Catch-up)\, 4×50 m Seitlage 6-1-6.\nHauptteil: 4×300 m ruhig (2:00–2:
@@ -350,7 +350,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-1@benedict-training
-DTSTAMP:20261122T203233Z
+DTSTAMP:20261122T203250Z
 SUMMARY:🚴 Rad lang · 90 min
 DESCRIPTION:90 min Grundlage 160–200 W\, Trittfrequenz 90–100.\nAnsti
  ege sitzend\, Watt nicht über 230.\nVerpflegung: ab Minute 30 alle 20 mi
