@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-08-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🚴 Rad lang · 100 min
 DESCRIPTION:100 min Grundlage 160–200 W (56–70 % von FTP 282)\, Tritt
  frequenz 90–100.\nAnstiege sitzend\, Watt nicht über 230.\nVerpflegung
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-10-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏊 Schwimmen · 4×200 m (Entlastung)
 DESCRIPTION:Einschwimmen 200 m locker. Technik 10 min: 4×50 m Abschlag (
  Catch-up)\, 4×50 m Seitlage 6-1-6 (Rotation)\, 2×50 m Faust geschlossen
@@ -52,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-10-2@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏋️ Kraft A · Beine (Entlastung)
 DESCRIPTION:Entlastung: gleiche Gewichte\, nur 2 Sätze pro Übung.\nAufw
  ärmen 5 min Rad/Rudergerät + 2 Sätze leicht.\n1) Beinpresse 2×6 (Beck
@@ -69,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-11-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🚴 Rad Trainer · 45 min locker (Entlastung)
 DESCRIPTION:Entlastung.\n45 min bei 150–180 W\, Trittfrequenz 95–100.
  \nDarin 4×30 s hohe Trittfrequenz (110+).
@@ -79,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-12-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏃 Lauf locker · 35 min (Entlastung)
 DESCRIPTION:35 min locker.\nPuls 145–157 (Grundlage)\, etwa 5:35–5:15
   min/km. Am Puls ausrichten\, nicht an der Pace.
@@ -89,7 +89,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-12-2@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🧘 Rumpf & Mobilität · 20 min (Entlastung)
 DESCRIPTION:Statt Kraft B.\nMcGill Big 3: Curl-up\, Seitstütz\, Vierfü
  ßler – je 3 Runden\, 8–10 s halten.\nHüftbeuger-Dehnung 2×45 s pro
@@ -102,7 +102,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-14-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏃 Langer Lauf · 60 min (Entlastung)
 DESCRIPTION:60 min ruhig\, Puls unter 157.\nPuls 145–157 (Grundlage)\, 
  etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an der Pace.
@@ -112,7 +112,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-14-2@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏊 Schwimmen · 2×400 m (Entlastung)
 DESCRIPTION:Einschwimmen 200 m locker.\nEntlastung. 2×400 m locker\, 1 m
  in Pause.\nGesamt ca. 1\,2 km.\nAusschwimmen 100–200 m locker.
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-15-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🚴 Rad lang · 60 min (Entlastung)
 DESCRIPTION:60 min Grundlage 160–200 W (56–70 % von FTP 282)\, Trittf
  requenz 90–100.\nEntlastung: ganz locker\, 150–180 W.
@@ -132,7 +132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏃 Lauf oder Rad · 40 min locker (nach Krankheit)
 DESCRIPTION:Nur wenn du seit 24 h fieberfrei bist und es dir klar besser 
  geht\, sonst Ruhe. Am Freitag gemeinsam anhand der Garmin-Daten entscheid
@@ -144,7 +144,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-22-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🚴 Rad Trainer · 60 min locker (nach Krankheit)
 DESCRIPTION:Nur wenn du seit 24 h fieberfrei bist und es dir klar besser 
  geht\, sonst Ruhe. Am Freitag gemeinsam anhand der Garmin-Daten entscheid
@@ -155,7 +155,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-23-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏋️ Kraft A leicht · Beine & Drücken
 DESCRIPTION:Leicht nach Krankheit: alle Übungen nur 2 Sätze\, ca. 70 % 
  der Gewichte\, nicht pressen. Bei pochendem Kopfweh abbrechen.\nAufwärme
@@ -178,7 +178,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🚴 Rad Trainer · 45 min locker
 DESCRIPTION:Nach Krankheit\, ganz locker.\n45 min bei 150–180 W\, Tritt
  frequenz 90–100. Keine Intervalle.
@@ -188,7 +188,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏃 Lauf locker · 35 min
 DESCRIPTION:Nach Krankheit\, ganz locker.\n35 min\, Puls unter 150.
 DTSTART;VALUE=DATE:20261125
@@ -197,7 +197,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏋️ Kraft B leicht · Ziehen\, einbeinig\, Rumpf
 DESCRIPTION:Leicht nach Krankheit: alle Übungen nur 2 Sätze\, ca. 70 % 
  der Gewichte\, nicht pressen. Bei pochendem Kopfweh abbrechen.\nAufwärme
@@ -220,7 +220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏃 Lauf locker · 50 min
 DESCRIPTION:50 min locker\, Puls unter 157.\nPuls 145–157 (Grundlage)\,
   etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an der Pace.\nWenn d
@@ -231,7 +231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🚴 Rad · 75 min Grundlage
 DESCRIPTION:75 min Grundlage 160–200 W\, Trittfrequenz 90–100. Keine 
  Intervalle.\nWenn du seit Donnerstag beschwerdefrei bist und die Werte gu
@@ -243,7 +243,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-30-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏃 Lauf locker · 30 min
 DESCRIPTION:30 min locker.\nPuls 145–157 (Grundlage)\, etwa 5:35–5:15
   min/km. Am Puls ausrichten\, nicht an der Pace.
@@ -253,7 +253,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🚴 Rad Trainer · Schwelle 3×6 min
 DESCRIPTION:10 min einfahren 160–200 W\, darin 2×1 min 250 W.\nHauptte
  il: 3×6 min bei 255–270 W (90–96 % FTP)\, Trittfrequenz 88–95\, 3 
@@ -265,7 +265,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏃 Lauf · 6×1 min zügig
 DESCRIPTION:10 min locker einlaufen.\n6×1 min zügig (Gefühl wie 10-km-
  Wettkampftempo)\, je 1 min locker traben.\nRest bis 30 min locker auslauf
@@ -276,7 +276,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏊 Schwimmen · 8×100 m zügig
 DESCRIPTION:Einschwimmen 200 m locker.\nHauptteil: 8×100 m zügig (1:50
  –1:55/100 m)\, 20 s Pause. Die letzten 2 ohne Pull-Buoy.\nAusschwimmen 
@@ -287,7 +287,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🚴 Rad Trainer · 45 min locker
 DESCRIPTION:Nach der letzten Klausur zum Abschalten.\n45 min Grundlage 16
  0–200 W\, Trittfrequenz 90–100. Keine Intervalle.
@@ -297,7 +297,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏃 Lauf locker · 30 min (optional)
 DESCRIPTION:Nur wenn der Umzug Luft lässt.\n30 min locker.\nPuls 145–1
  57 (Grundlage)\, etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an d
@@ -308,7 +308,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏃 Lauf locker · 30 min (optional)
 DESCRIPTION:Nur wenn der Umzug Luft lässt.\n30 min locker.\nPuls 145–1
  57 (Grundlage)\, etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an d
@@ -319,7 +319,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🚴 Rad Trainer · 45 min Grundlage
 DESCRIPTION:45 min Grundlage 160–200 W\, Trittfrequenz 90–100.
 DTSTART;VALUE=DATE:20261211
@@ -328,7 +328,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏃 Lauf · 60 min Grundlage
 DESCRIPTION:60 min ruhig\, Puls unter 157.\nPuls 145–157 (Grundlage)\, 
  etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an der Pace.
@@ -338,7 +338,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-2@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🏊 Schwimmen · 4×300 m
 DESCRIPTION:Einschwimmen 200 m locker. Technik 10 min: 4×50 m Abschlag (
  Catch-up)\, 4×50 m Seitlage 6-1-6.\nHauptteil: 4×300 m ruhig (2:00–2:
@@ -350,13 +350,101 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-1@benedict-training
-DTSTAMP:20261122T203250Z
+DTSTAMP:20261220T212220Z
 SUMMARY:🚴 Rad lang · 90 min
 DESCRIPTION:90 min Grundlage 160–200 W\, Trittfrequenz 90–100.\nAnsti
  ege sitzend\, Watt nicht über 230.\nVerpflegung: ab Minute 30 alle 20 mi
  n ca. 20 g Kohlenhydrate (60 g/h)\, 500–750 ml pro Stunde.
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-1@benedict-training
+DTSTAMP:20261220T212220Z
+SUMMARY:🚴 Rolle · 60 min locker
+DESCRIPTION:60 min locker 160–190 W\, Trittfrequenz 90–100. Keine Int
+ ervalle.
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-2@benedict-training
+DTSTAMP:20261220T212220Z
+SUMMARY:🧘 Home · Rücken & Rumpf 20 min
+DESCRIPTION:Home 20 min\, 2 Runden\, Matte genügt:\n1) Dead Bug 8 pro Se
+ ite\n2) Bird-Dog 8 pro Seite\, 3 s halten\n3) Seitstütz 20–30 s pro Se
+ ite\n4) Unterarmstütz 20–30 s\n5) Glute Bridge 12\n6) Split Squat ohne
+  Gewicht 10 pro Bein\n7) Wadenheben 15\nRücken neutral\, ruhig atmen. St
+ rahlt es ins rechte Bein aus: Übung weglassen.
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-1@benedict-training
+DTSTAMP:20261220T212220Z
+SUMMARY:🏃 Lauf locker · 40 min
+DESCRIPTION:40 min locker\, Puls unter 157.\nPuls 145–157 (Grundlage)\,
+  etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an der Pace.
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-1@benedict-training
+DTSTAMP:20261220T212220Z
+SUMMARY:🚴 Rolle · 60 min Grundlage
+DESCRIPTION:60 min Grundlage 160–200 W\, Trittfrequenz 90–100.
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-2@benedict-training
+DTSTAMP:20261220T212220Z
+SUMMARY:🧘 Home · Rücken & Rumpf 20 min
+DESCRIPTION:Home 20 min\, 2 Runden\, Matte genügt:\n1) Dead Bug 8 pro Se
+ ite\n2) Bird-Dog 8 pro Seite\, 3 s halten\n3) Seitstütz 20–30 s pro Se
+ ite\n4) Unterarmstütz 20–30 s\n5) Glute Bridge 12\n6) Split Squat ohne
+  Gewicht 10 pro Bein\n7) Wadenheben 15\nRücken neutral\, ruhig atmen. St
+ rahlt es ins rechte Bein aus: Übung weglassen.
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-1@benedict-training
+DTSTAMP:20261220T212220Z
+SUMMARY:🚴 Rolle · 3×8 min Sweet Spot
+DESCRIPTION:Vormittags.\n15 min einfahren locker\, darin 3×30 s etwas z
+ ügiger.\nHauptteil: 3×8 min bei 240–255 W\, 5 min locker dazwischen.\
+ nRest locker ausfahren\, gesamt 75 min.\nTrinken: 500–750 ml pro Stunde
+ .
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-1@benedict-training
+DTSTAMP:20261220T212220Z
+SUMMARY:🚴 Rolle lang · 90–105 min
+DESCRIPTION:90–105 min Grundlage 160–200 W\, Trittfrequenz 90–100.\
+ nVerpflegung: ab Minute 30 alle 20 min ca. 20 g Kohlenhydrate\, 500–750
+  ml pro Stunde.
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-1@benedict-training
+DTSTAMP:20261220T212220Z
+SUMMARY:🏃 Lauf lang · 60 min locker
+DESCRIPTION:60 min locker\, Puls unter 157.\nPuls 145–157 (Grundlage)\,
+  etwa 5:35–5:15 min/km. Am Puls ausrichten\, nicht an der Pace.
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
